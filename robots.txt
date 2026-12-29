@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pablobf84.github.io/storealyst/sitemap.xml
